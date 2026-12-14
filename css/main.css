@@ -442,3 +442,27 @@ a:hover {
 .list_no_dot {
     list-style: none;
 }
+/* Social icon links in the header bio */
+.social-links {
+  margin: 8px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.social-links a {
+  display: inline-flex;
+  line-height: 0;
+}
+
+.social-links svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  transition: opacity 0.15s ease;
+}
+
+.social-links a:hover svg {
+  opacity: 0.65;
+}
